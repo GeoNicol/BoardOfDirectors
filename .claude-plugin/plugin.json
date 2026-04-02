@@ -1,0 +1,22 @@
+{
+  "name": "board-of-directors",
+  "description": "Circular AI governance system where specialized AI agents serve as board members, deliberating and voting on project decisions. User is CEO/Chairman with veto power.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Geo Nicolaidis"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/GeoNicol/BoardOfDirectors",
+  "homepage": "https://github.com/GeoNicol/BoardOfDirectors#readme",
+  "keywords": [
+    "governance",
+    "board",
+    "agents",
+    "decision-making",
+    "multi-agent",
+    "deliberation",
+    "circular-organization"
+  ],
+  "commands": "./commands",
+  "skills": "./skills"
+}

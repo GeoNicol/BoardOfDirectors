@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "tool == 'Bash' && tool_input.command matches '(git commit|git merge|git rebase)'",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -f .claude/board/config.json ]; then echo '[Board of Directors] Significant change committed. Consider /board-review for multi-perspective feedback.'; fi"
+          }
+        ],
+        "description": "Soft reminder after significant git operations about board review availability"
+      }
+    ]
+  }
+}

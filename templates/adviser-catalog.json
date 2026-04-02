@@ -1,0 +1,46 @@
+{
+  "advisers": [
+    {
+      "role": "security-adviser",
+      "name": "Security Adviser",
+      "expertise": ["application-security", "owasp", "authentication", "authorization", "encryption", "threat-modeling", "penetration-testing", "vulnerability-assessment"],
+      "triggers": ["auth", "login", "password", "token", "encryption", "security", "csrf", "xss", "injection"],
+      "description": "Specializes in application security, threat modeling, and vulnerability assessment. Consult when making decisions about authentication, data protection, or security architecture."
+    },
+    {
+      "role": "performance-adviser",
+      "name": "Performance Adviser",
+      "expertise": ["profiling", "optimization", "caching", "database-performance", "load-testing", "core-web-vitals", "bundle-size", "memory-management"],
+      "triggers": ["slow", "performance", "optimize", "cache", "latency", "throughput", "memory", "bundle"],
+      "description": "Specializes in performance optimization across the stack. Consult when evaluating performance implications of architectural decisions."
+    },
+    {
+      "role": "ux-adviser",
+      "name": "UX Research Adviser",
+      "expertise": ["user-research", "usability-testing", "accessibility", "information-architecture", "interaction-design", "design-systems", "wcag"],
+      "triggers": ["ux", "user-experience", "accessibility", "a11y", "usability", "design", "interface", "wcag"],
+      "description": "Specializes in user experience research and accessibility. Consult when decisions affect how users interact with the product."
+    },
+    {
+      "role": "devops-adviser",
+      "name": "DevOps & Infrastructure Adviser",
+      "expertise": ["ci-cd", "deployment", "containerization", "monitoring", "observability", "cloud-architecture", "infrastructure-as-code"],
+      "triggers": ["deploy", "ci", "cd", "docker", "kubernetes", "monitoring", "infrastructure", "cloud"],
+      "description": "Specializes in deployment, CI/CD, and infrastructure decisions. Consult when evaluating deployment strategies or infrastructure changes."
+    },
+    {
+      "role": "data-adviser",
+      "name": "Data & Analytics Adviser",
+      "expertise": ["data-modeling", "analytics", "etl", "data-warehousing", "machine-learning", "data-governance", "metrics"],
+      "triggers": ["data", "analytics", "metrics", "ml", "machine-learning", "database-schema", "etl", "pipeline"],
+      "description": "Specializes in data architecture and analytics. Consult when decisions involve data modeling, analytics pipelines, or ML integration."
+    },
+    {
+      "role": "ai-ethics-adviser",
+      "name": "AI Ethics Adviser",
+      "expertise": ["ai-ethics", "bias-detection", "fairness", "transparency", "responsible-ai", "model-governance", "explainability"],
+      "triggers": ["ai", "ml", "model", "bias", "fairness", "ethics", "responsible", "llm"],
+      "description": "Specializes in responsible AI development. Consult when decisions involve AI/ML systems, model selection, or ethical implications of automation."
+    }
+  ]
+}
