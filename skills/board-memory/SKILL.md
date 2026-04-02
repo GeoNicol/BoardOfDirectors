@@ -59,8 +59,11 @@ Create the directory tree and initial files:
 ├── meetings/                # Empty initially
 ├── decisions/
 │   └── index.json           # Empty array initially
-└── actions/
-    └── action-items.json    # Empty array initially
+├── actions/
+│   └── action-items.json    # Empty array initially
+└── context/                 # Project context (optional)
+    ├── project-vision.md    # From CLAUDE.md or user input
+    └── tech-stack.md        # Auto-detected tech stack
 ```
 
 ### Initial Member File Schema
@@ -85,7 +88,7 @@ Create the directory tree and initial files:
   "meetingId": "MTG-<NNN>",
   "motion": "<motion text>",
   "raisedBy": "<role or chairman>",
-  "category": "<architecture|technology|process|resource|security|product>",
+  "category": "<architecture|technology|process|resource|security|product|strategic|emergency>",
   "discussion": [
     {
       "speaker": "<role>",
